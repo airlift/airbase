@@ -205,7 +205,6 @@
         <dep.packaging.version>463</dep.packaging.version>
 
         <!-- Dependency versions, keep sorted -->
-        <dep.airlift.guice.version>10</dep.airlift.guice.version>
         <dep.asm.version>9.11.1</dep.asm.version>
         <dep.assertj-core.version>3.27.7</dep.assertj-core.version>
         <dep.byte-buddy.version>1.18.17</dep.byte-buddy.version>
@@ -246,6 +245,7 @@
         <dep.slice.version>2.11</dep.slice.version>
         <dep.spotbugs-annotations.version>4.10.5</dep.spotbugs-annotations.version>
         <dep.testng.version>6.10</dep.testng.version>
+        <dep.zest.version>12</dep.zest.version>
 
         <!-- license headers -->
         <air.license.owner>${project.organization.name}</air.license.owner>
@@ -494,15 +494,15 @@
 
             <dependency>
                 <groupId>io.airlift</groupId>
-                <artifactId>guice</artifactId>
-                <version>${dep.airlift.guice.version}</version>
-                <classifier>classes</classifier>
+                <artifactId>slice</artifactId>
+                <version>${dep.slice.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>io.airlift</groupId>
-                <artifactId>slice</artifactId>
-                <version>${dep.slice.version}</version>
+                <artifactId>zest</artifactId>
+                <version>${dep.zest.version}</version>
+                <classifier>classes</classifier>
             </dependency>
 
             <dependency>
