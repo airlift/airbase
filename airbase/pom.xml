@@ -202,7 +202,7 @@
         <dep.plugin.wrapper.version>3.3.4</dep.plugin.wrapper.version>
 
         <!-- Packaging for the tarball deployment -->
-        <dep.packaging.version>463</dep.packaging.version>
+        <dep.packaging.version>464</dep.packaging.version>
 
         <!-- Dependency versions, keep sorted -->
         <dep.asm.version>9.11.1</dep.asm.version>
