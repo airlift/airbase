@@ -245,6 +245,7 @@
         <dep.slice.version>2.12</dep.slice.version>
         <dep.spotbugs-annotations.version>4.10.5</dep.spotbugs-annotations.version>
         <dep.testng.version>6.10</dep.testng.version>
+        <dep.units.version>1.14</dep.units.version>
         <dep.zest.version>12</dep.zest.version>
 
         <!-- license headers -->
@@ -496,6 +497,12 @@
                 <groupId>io.airlift</groupId>
                 <artifactId>slice</artifactId>
                 <version>${dep.slice.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.airlift</groupId>
+                <artifactId>units</artifactId>
+                <version>${dep.units.version}</version>
             </dependency>
 
             <dependency>
