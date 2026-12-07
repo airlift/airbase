@@ -502,7 +502,6 @@
                 <groupId>io.airlift</groupId>
                 <artifactId>zest</artifactId>
                 <version>${dep.zest.version}</version>
-                <classifier>classes</classifier>
             </dependency>
 
             <dependency>
