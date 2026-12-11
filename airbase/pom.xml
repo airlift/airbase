@@ -1153,6 +1153,7 @@
                     <version>${dep.plugin.commit-id.version}</version>
                     <configuration>
                         <runOnlyOnce>true</runOnlyOnce>
+                        <useNativeGit>true</useNativeGit>
                         <!-- Include only properties used above to speed up build (https://github.com/git-commit-id/git-commit-id-maven-plugin/issues/462) -->
                         <includeOnlyProperties>
                             <includeOnlyProperty>\Qgit.commit.id</includeOnlyProperty>
