@@ -748,6 +748,9 @@
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-clean-plugin</artifactId>
                     <version>${dep.plugin.clean.version}</version>
+                    <configuration>
+                        <fast>true</fast>
+                    </configuration>
                 </plugin>
 
                 <plugin>
