@@ -4,7 +4,7 @@
 
     <groupId>io.airlift</groupId>
     <artifactId>airbase</artifactId>
-    <version>431-SNAPSHOT</version>
+    <version>431</version>
     <packaging>pom</packaging>
 
     <name>airbase</name>
@@ -31,7 +31,7 @@
     <scm>
         <connection>scm:git:git@github.com/airlift/airbase.git</connection>
         <developerConnection>scm:git:git@github.com:airlift/airbase.git</developerConnection>
-        <tag>HEAD</tag>
+        <tag>431</tag>
         <url>https://github.com/airlift/airbase</url>
     </scm>
 
@@ -54,7 +54,7 @@
         <project.build.targetJdk>8</project.build.targetJdk>
         <project.report.outputEncoding>UTF-8</project.report.outputEncoding>
         <project.report.inputEncoding>UTF-8</project.report.inputEncoding>
-        <project.build.outputTimestamp>2026-12-09T10:44:27Z</project.build.outputTimestamp>
+        <project.build.outputTimestamp>2026-12-11T18:33:05Z</project.build.outputTimestamp>
 
         <!-- airlift build specific options are prefixed air.build. -->
 
@@ -911,7 +911,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-enforcer</artifactId>
-                            <version>431-SNAPSHOT</version>
+                            <version>431</version>
                         </dependency>
                         <dependency>
                             <groupId>org.codehaus.mojo</groupId>
@@ -1411,7 +1411,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-policy</artifactId>
-                            <version>431-SNAPSHOT</version>
+                            <version>431</version>
                         </dependency>
                     </dependencies>
                     <executions>
@@ -1517,7 +1517,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-policy</artifactId>
-                            <version>431-SNAPSHOT</version>
+                            <version>431</version>
                         </dependency>
                     </dependencies>
                     <executions>
