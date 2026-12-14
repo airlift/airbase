@@ -5,7 +5,7 @@
     <parent>
         <groupId>io.airlift</groupId>
         <artifactId>airbase-root</artifactId>
-        <version>432</version>
+        <version>433-SNAPSHOT</version>
     </parent>
 
     <artifactId>airbase-policy</artifactId>
@@ -15,6 +15,6 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <project.build.outputTimestamp>2026-12-14T06:08:37Z</project.build.outputTimestamp>
+        <project.build.outputTimestamp>2026-12-14T06:09:03Z</project.build.outputTimestamp>
     </properties>
 </project>
