@@ -246,7 +246,7 @@
         <dep.spotbugs-annotations.version>4.10.5</dep.spotbugs-annotations.version>
         <dep.testng.version>6.10</dep.testng.version>
         <dep.units.version>1.15</dep.units.version>
-        <dep.zest.version>13</dep.zest.version>
+        <dep.zest.version>14</dep.zest.version>
 
         <!-- license headers -->
         <air.license.owner>${project.organization.name}</air.license.owner>
