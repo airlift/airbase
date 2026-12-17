@@ -1035,9 +1035,12 @@
                             <java.util.logging.SimpleFormatter.format>%1$tY-%1$tm-%1$tdT%1$tH:%1$tM:%1$tS.%1$tL%1$tz %4$s %5$s%6$s%n</java.util.logging.SimpleFormatter.format>
                             <!-- Set as a system property: Surefire scans for test classes without its configurationParameters -->
                             <junit.platform.discovery.issue.severity.critical>${air.test.discovery-issue.critical-severity}</junit.platform.discovery.issue.severity.critical>
+                            <junit.jupiter.testclass.order.default>org.junit.jupiter.api.ClassOrderer$Random</junit.jupiter.testclass.order.default>
                         </systemPropertyVariables>
                         <trimStackTrace>false</trimStackTrace>
-                        <runOrder>random</runOrder>
+                        <!-- Do not set runOrder=random because Surefire 3.6+ maps it to MethodOrderer$Random,
+                             whose default execution mode is SAME_THREAD, disabling concurrent method execution. -->
+                        <runOrder>filesystem</runOrder>
                         <failIfNoTests>true</failIfNoTests>
                         <parallel>${air.test.parallel}</parallel>
                         <threadCount>${air.test.thread-count}</threadCount>
