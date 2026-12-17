@@ -913,6 +913,14 @@
                             <artifactId>airbase-enforcer</artifactId>
                             <version>434-SNAPSHOT</version>
                         </dependency>
+                        <!-- Explicit dependency before extra-enforcer-rules ensures the built-in -->
+                        <!-- enforceBytecodeVersion rule takes precedence on Maven < 3.10.3 where -->
+                        <!-- @org.eclipse.sisu.Priority is not exported to plugin class realms.   -->
+                        <dependency>
+                            <groupId>org.apache.maven.enforcer</groupId>
+                            <artifactId>enforcer-rules</artifactId>
+                            <version>${dep.plugin.enforcer.version}</version>
+                        </dependency>
                         <dependency>
                             <groupId>org.codehaus.mojo</groupId>
                             <artifactId>extra-enforcer-rules</artifactId>
