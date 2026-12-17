@@ -1041,6 +1041,9 @@
                             <user.timezone>${air.test.timezone}</user.timezone>
                             <java.awt.headless>true</java.awt.headless>
                             <java.util.logging.SimpleFormatter.format>%1$tY-%1$tm-%1$tdT%1$tH:%1$tM:%1$tS.%1$tL%1$tz %4$s %5$s%6$s%n</java.util.logging.SimpleFormatter.format>
+                            <!-- With runOrder=random, Surefire 3.6+ installs MethodOrderer$Random, which
+                                 forces SAME_THREAD unless the test explicitly uses @Execution(CONCURRENT). -->
+                            <junit.jupiter.testmethod.order.default>org.junit.jupiter.api.MethodOrderer$Default</junit.jupiter.testmethod.order.default>
                             <!-- Set as a system property: Surefire scans for test classes without its configurationParameters -->
                             <junit.platform.discovery.issue.severity.critical>${air.test.discovery-issue.critical-severity}</junit.platform.discovery.issue.severity.critical>
                         </systemPropertyVariables>
