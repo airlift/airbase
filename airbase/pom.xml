@@ -1642,15 +1642,16 @@
                     <execution>
                         <id>surefire-enable-preview</id>
                         <goals>
-                            <goal>bsh-property</goal>
+                            <goal>regex-property</goal>
                         </goals>
                         <phase>initialize</phase>
-                        <configuration>
-                            <properties>
-                                <property>surefireEnablePreview</property>
-                            </properties>
-                            <source>value = project.getProperties().getProperty("air.compiler.enable-preview");
-                                surefireEnablePreview = Boolean.parseBoolean(value) ? "--enable-preview" : "";</source>
+                        <configuration combine.self="override">
+                            <!-- Capture the flag only when air.compiler.enable-preview is true (any case);
+                                 the catch-all matches every other value, so $1 expands to empty instead of failing the build -->
+                            <name>surefireEnablePreview</name>
+                            <value>--enable-preview=${air.compiler.enable-preview}</value>
+                            <regex>(?is)^(--enable-preview)=true\z|^.*$</regex>
+                            <replacement>$1</replacement>
                         </configuration>
                     </execution>
                 </executions>
