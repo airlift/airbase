@@ -245,7 +245,7 @@
         <dep.slice.version>2.15</dep.slice.version>
         <dep.spotbugs-annotations.version>4.10.5</dep.spotbugs-annotations.version>
         <dep.testng.version>6.10</dep.testng.version>
-        <dep.units.version>1.16</dep.units.version>
+        <dep.units.version>1.17</dep.units.version>
         <dep.zest.version>14</dep.zest.version>
 
         <!-- license headers -->
