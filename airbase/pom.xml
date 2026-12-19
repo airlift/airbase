@@ -4,7 +4,7 @@
 
     <groupId>io.airlift</groupId>
     <artifactId>airbase</artifactId>
-    <version>434</version>
+    <version>435-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>airbase</name>
@@ -31,7 +31,7 @@
     <scm>
         <connection>scm:git:git@github.com/airlift/airbase.git</connection>
         <developerConnection>scm:git:git@github.com:airlift/airbase.git</developerConnection>
-        <tag>434</tag>
+        <tag>HEAD</tag>
         <url>https://github.com/airlift/airbase</url>
     </scm>
 
@@ -54,7 +54,7 @@
         <project.build.targetJdk>8</project.build.targetJdk>
         <project.report.outputEncoding>UTF-8</project.report.outputEncoding>
         <project.report.inputEncoding>UTF-8</project.report.inputEncoding>
-        <project.build.outputTimestamp>2026-12-19T08:53:56Z</project.build.outputTimestamp>
+        <project.build.outputTimestamp>2026-12-19T08:54:22Z</project.build.outputTimestamp>
 
         <!-- airlift build specific options are prefixed air.build. -->
 
@@ -911,7 +911,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-enforcer</artifactId>
-                            <version>434</version>
+                            <version>435-SNAPSHOT</version>
                         </dependency>
                         <!-- Explicit dependency before extra-enforcer-rules ensures the built-in -->
                         <!-- enforceBytecodeVersion rule takes precedence on Maven < 3.10.3 where -->
@@ -1419,7 +1419,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-policy</artifactId>
-                            <version>434</version>
+                            <version>435-SNAPSHOT</version>
                         </dependency>
                     </dependencies>
                     <executions>
@@ -1525,7 +1525,7 @@
                         <dependency>
                             <groupId>io.airlift</groupId>
                             <artifactId>airbase-policy</artifactId>
-                            <version>434</version>
+                            <version>435-SNAPSHOT</version>
                         </dependency>
                     </dependencies>
                     <executions>
